@@ -213,7 +213,14 @@ section {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+    --page-bg: #111827;
+    --surface: #1f2937;
+    --text: #f3f4f6;
+    --muted: #cbd5e1;
+    --link: #9ec5fe;
+    --border: #9ca3af;
+    --focus: #ffbf69;
   }
 }
 
