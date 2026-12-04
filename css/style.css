@@ -68,6 +68,21 @@ footer {
   border-bottom: 0.15rem solid var(--border);
 }
 
+.profile-intro {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-photo {
+  flex: 0 0 5rem;
+  width: 5rem;
+  height: 5rem;
+  object-fit: cover;
+  border: 0.15rem solid var(--border);
+  border-radius: 50%;
+}
+
 main {
   display: grid;
   gap: 1rem;
@@ -114,8 +129,7 @@ nav a {
 .card img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
   border-radius: 0.4rem;
 }
 
@@ -161,14 +175,13 @@ section {
     column-gap: 2rem;
   }
 
-  .site-header h1,
-  .site-header > p {
+  .profile-intro {
     grid-column: 1;
   }
 
   .site-header nav {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1;
     max-width: 34rem;
     justify-self: end;
   }

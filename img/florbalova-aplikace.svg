@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Florbalová aplikace</title>
+  <desc id="desc">Ilustrace okna aplikace s přehledem týmů, zápasu a florbalového hřiště.</desc>
+  <rect width="640" height="360" rx="24" fill="#eaf1f8"/>
+  <rect x="54" y="38" width="532" height="284" rx="14" fill="#ffffff" stroke="#24415f" stroke-width="8"/>
+  <path d="M58 84h524" stroke="#24415f" stroke-width="44"/>
+  <circle cx="84" cy="84" r="7" fill="#ff7b72"/>
+  <circle cx="108" cy="84" r="7" fill="#ffd166"/>
+  <circle cx="132" cy="84" r="7" fill="#72d6a0"/>
+  <rect x="82" y="116" width="112" height="178" rx="8" fill="#edf2f7"/>
+  <rect x="101" y="138" width="72" height="10" rx="5" fill="#8294a8"/>
+  <rect x="101" y="163" width="58" height="8" rx="4" fill="#b0bdca"/>
+  <rect x="101" y="184" width="68" height="8" rx="4" fill="#b0bdca"/>
+  <rect x="101" y="205" width="50" height="8" rx="4" fill="#b0bdca"/>
+  <rect x="101" y="246" width="72" height="28" rx="7" fill="#2c6e9b"/>
+  <rect x="214" y="116" width="344" height="72" rx="10" fill="#f3f6fa"/>
+  <circle cx="253" cy="152" r="19" fill="#2c6e9b"/>
+  <circle cx="519" cy="152" r="19" fill="#d95d5d"/>
+  <rect x="292" y="135" width="38" height="34" rx="6" fill="#dce5ee"/>
+  <rect x="438" y="135" width="38" height="34" rx="6" fill="#dce5ee"/>
+  <rect x="214" y="202" width="344" height="92" rx="10" fill="#d8edf0"/>
+  <rect x="229" y="216" width="314" height="64" rx="28" fill="#f8fbfc" stroke="#397b83" stroke-width="3"/>
+  <path d="M386 217v62M230 248h313" stroke="#82aeb2" stroke-width="2"/>
+  <circle cx="386" cy="248" r="17" fill="none" stroke="#82aeb2" stroke-width="2"/>
+  <circle cx="253" cy="248" r="12" fill="none" stroke="#82aeb2" stroke-width="2"/>
+  <circle cx="519" cy="248" r="12" fill="none" stroke="#82aeb2" stroke-width="2"/>
+  <circle cx="407" cy="248" r="6" fill="#202c40"/>
+  <path d="m459 304 28-17 6 7-24 19z" fill="#202c40"/>
+  <circle cx="495" cy="311" r="7" fill="#d95d5d"/>
+</svg>

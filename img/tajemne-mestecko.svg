@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Tajemné městečko</title>
+  <desc id="desc">Město za soumraku s měsícem, domy, cestou a světly v oknech.</desc>
+  <rect width="640" height="360" rx="24" fill="#172033"/>
+  <circle cx="500" cy="82" r="36" fill="#ffe8a3"/>
+  <circle cx="108" cy="62" r="3" fill="#fff4cc"/>
+  <circle cx="185" cy="104" r="2.5" fill="#fff4cc"/>
+  <circle cx="390" cy="48" r="2.5" fill="#fff4cc"/>
+  <path d="M0 245 95 185l68 42 100-89 95 94 87-65 115 78v115H0z" fill="#293750"/>
+  <path d="M0 286 95 232l70 38 98-71 97 70 87-45 115 64v72H0z" fill="#354761"/>
+  <rect x="44" y="215" width="92" height="108" rx="4" fill="#52647a"/>
+  <path d="m34 218 56-46 56 46z" fill="#75849a"/>
+  <rect x="67" y="242" width="16" height="20" fill="#ffd166"/>
+  <rect x="99" y="242" width="16" height="20" fill="#ffd166"/>
+  <rect x="179" y="248" width="115" height="75" rx="4" fill="#465a72"/>
+  <path d="m168 250 69-49 69 49z" fill="#8090a3"/>
+  <rect x="202" y="270" width="18" height="22" fill="#ffd166"/>
+  <rect x="251" y="270" width="18" height="22" fill="#ffd166"/>
+  <rect x="352" y="218" width="112" height="105" rx="4" fill="#52647a"/>
+  <path d="m340 220 68-55 68 55z" fill="#75849a"/>
+  <rect x="374" y="244" width="18" height="22" fill="#ffd166"/>
+  <rect x="423" y="244" width="18" height="22" fill="#ffd166"/>
+  <rect x="487" y="250" width="105" height="73" rx="4" fill="#465a72"/>
+  <path d="m477 252 63-45 63 45z" fill="#8090a3"/>
+  <rect x="508" y="270" width="17" height="21" fill="#ffd166"/>
+  <rect x="551" y="270" width="17" height="21" fill="#ffd166"/>
+  <path d="M250 360 315 286h38l70 74z" fill="#202c40"/>
+  <path d="M326 360 336 286h12l18 74z" fill="#718096"/>
+</svg>
