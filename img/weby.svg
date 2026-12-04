@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="24" fill="#e8f0fe"/>
+  <rect x="150" y="55" width="340" height="220" rx="14" fill="#243b53"/>
+  <rect x="168" y="73" width="304" height="184" rx="6" fill="#ffffff"/>
+  <text x="195" y="135" font-family="monospace" font-size="27" fill="#174ea6">&lt;html&gt;</text>
+  <text x="215" y="180" font-family="monospace" font-size="25" fill="#188038">Tvořím web</text>
+  <text x="195" y="222" font-family="monospace" font-size="27" fill="#174ea6">&lt;/html&gt;</text>
+  <path d="M115 286h410l45 30H70z" fill="#52677d"/>
+</svg>
