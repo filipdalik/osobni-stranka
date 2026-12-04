@@ -17,8 +17,6 @@ Osobní web Filipa Dalíka.
 
 
 \## Media rules
-
-
 | Nastavení | Co se mění a proč |
 |---|---|
 | Šířka okna | Rozvržení přechází od jednoho sloupce ke dvěma a třem, aby se obsah vešel na malé i široké displeje. |
