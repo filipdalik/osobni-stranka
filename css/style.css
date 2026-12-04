@@ -7,6 +7,7 @@
   --link: #0645ad;
   --border: #64748b;
   --focus: #b54708;
+  --surface-translucent: rgba(255, 255, 255, 0.88);
 }
 
 * {
@@ -100,6 +101,9 @@ nav a {
   background: var(--surface);
   border: 0.1rem solid var(--border);
   border-radius: 0.75rem;
+  background-color: var(--surface-translucent);
+  backdrop-filter: blur(0.5rem);
+  -webkit-backdrop-filter: blur(0.5rem);
 }
 
 #projekty {
@@ -222,6 +226,7 @@ section {
     --link: #9ec5fe;
     --border: #9ca3af;
     --focus: #ffbf69;
+    --surface-translucent: rgba(31, 41, 55, 0.88);
   }
 }
 
@@ -277,7 +282,15 @@ section {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .site-header,
+  .card,
+  .skip-link {
+    opacity: 1;
+    background-color: var(--surface);
+    background-image: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
