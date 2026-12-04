@@ -1,3 +1,137 @@
+:root {
+  color-scheme: light;
+  --page-bg: #f3f6fa;
+  --surface: #ffffff;
+  --text: #1b2430;
+  --muted: #465466;
+  --link: #0645ad;
+  --border: #64748b;
+  --focus: #b54708;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--focus);
+  outline-offset: 0.2rem;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: -999rem;
+  top: 0.5rem;
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.skip-link:focus {
+  inset-inline-start: 0.5rem;
+}
+
+.site-header,
+main,
+footer {
+  padding-inline: 1rem;
+}
+
+.site-header {
+  padding-block: 1.5rem;
+  background: var(--surface);
+  border-bottom: 0.15rem solid var(--border);
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+  max-width: 70rem;
+  margin-inline: auto;
+  padding-block: 1.5rem;
+}
+
+footer {
+  padding-block: 1rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.4rem 0;
+}
+
+.card {
+  padding: 1rem;
+  background: var(--surface);
+  border: 0.1rem solid var(--border);
+  border-radius: 0.75rem;
+}
+
+#projekty {
+  display: grid;
+  gap: 1rem;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.4rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.65rem;
+  border: 0.1rem solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+section {
+  scroll-margin-block-start: 1rem;
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
