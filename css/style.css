@@ -225,7 +225,41 @@ section {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --text: #000000;
+    --muted: #111111;
+    --link: #0000b3;
+    --border: #111111;
+    --focus: #000000;
+  }
+
+  a {
+    text-decoration-line: underline;
+    text-decoration-thickness: 0.12em;
+  }
+
+  .card {
+    border-width: 0.2rem;
+  }
+
+  .site-header {
+    border-bottom-width: 0.2rem;
+  }
+
+  th,
+  td {
+    border-width: 0.15rem;
+  }
+
+  :focus-visible {
+    outline-width: 0.3rem;
+  }
+
+  body,
+  .site-header,
+  .card {
+    background-image: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -238,4 +272,16 @@ section {
 
 @media (forced-colors: active) {
   /* TODO */
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --page-bg: #000000;
+    --surface: #111111;
+    --text: #ffffff;
+    --muted: #f2f2f2;
+    --link: #a6c8ff;
+    --border: #ffffff;
+    --focus: #ffeb3b;
+  }
 }
