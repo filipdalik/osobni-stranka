@@ -29,6 +29,7 @@ body {
 a {
   color: var(--link);
   text-underline-offset: 0.15em;
+  transition: text-decoration-thickness 160ms ease;
 }
 
 a:hover {
@@ -263,7 +264,16 @@ section {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
