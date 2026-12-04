@@ -294,7 +294,33 @@ section {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  body {
+    color: CanvasText;
+    background: Canvas;
+  }
+
+  .site-header,
+  .card,
+  .skip-link {
+    color: CanvasText;
+    background: Canvas;
+    border: 0.15rem solid CanvasText;
+  }
+
+  a {
+    color: LinkText;
+    text-decoration: underline;
+  }
+
+  th,
+  td {
+    border-color: CanvasText;
+  }
+
+  :focus-visible {
+    outline: 0.2rem solid Highlight;
+    outline-offset: 0.2rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) and (prefers-contrast: more) {
